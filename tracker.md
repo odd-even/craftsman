@@ -1,6 +1,6 @@
 # Tracker — Craftsman Building & Renovations
 
-**Last updated:** 2026-11-30
+**Last updated:** 2026-12-06
 **Current engagement:** Monthly digital presence
 **Report month:** 2026-11
 
@@ -12,7 +12,7 @@
 | Site | Live | craftsmanhomesva.com |
 | Area pages | Live | Lynchburg, Campbell, Amherst, Bedford, Appomattox, Madison Heights |
 | October report | Published | Pre-send polish live on hub |
-| November report | Ready to ship | Encrypted · push hub to publish |
+| November report | Published | Reviews ask is Craftsman’s · walkthrough line removed |
 | Hub | https://odd-even.github.io/craftsman/ | password in client.md |
 
 ## Next

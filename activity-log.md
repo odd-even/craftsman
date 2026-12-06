@@ -36,3 +36,10 @@ Append-only. Each entry feeds the monthly report.
 - Opened `_assets/2026-11/` with a checklist of the November screens to capture.
 - November report drafted: `monthly-reports/2026-11.md` + `reports/src/2026-11-digital-presence.html` (action plan + two client asks). Hub index, encrypt script, and October nav updated; re-encrypted. Not pushed.
 - Site checks: sitemap lists 26 live URLs; /contact-us, /estimate → /contact (308), /areas → /contact#areas (307), apex → www. The two Contact titles in GA4 are one page retitled mid-month.
+
+## 2026-12-06
+
+- November action plan: “Ask recent clients for Google reviews” is Craftsman’s to do. Removed the O+E link-and-template note from the report and the monthly draft.
+- November “Please review & reply” intro no longer offers a walkthrough.
+- Drafted the November share email (`emails/2026-11-monthly-report.html`) for review. Not sent yet.
+- Re-encrypted the November hub and pushed it to https://odd-even.github.io/craftsman/
