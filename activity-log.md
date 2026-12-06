@@ -43,3 +43,4 @@ Append-only. Each entry feeds the monthly report.
 - November “Please review & reply” intro no longer offers a walkthrough.
 - Drafted the November share email (`emails/2026-11-monthly-report.html`) for review. Not sent yet.
 - Re-encrypted the November hub and pushed it to https://odd-even.github.io/craftsman/
+- Client-facing copy addresses Josh only.
